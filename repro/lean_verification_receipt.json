@@ -1,0 +1,956 @@
+{
+ "description": "The five Lean 4.37.0 packages in stages/*/lean. The recorded runs used the same bytes: files_sha256 are the hashes of the files here and of the files in the source archives.",
+ "lean_version": "4.37.0",
+ "toolchain": "leanprover/lean4:v4.37.0",
+ "dependencies": [],
+ "disposition": "VERIFIED",
+ "verdict": "PASS",
+ "exit_code": 0,
+ "complete": true,
+ "total_theorems": 35,
+ "audited_count": 35,
+ "axioms_reported": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "nonstandard_axioms": [],
+ "forbidden_tokens_in_code": [],
+ "leanchecker_mode": "--fresh on x86_64 and aarch64, Init included; the runs with all checks replayed each package on top of Init, whose object files have the hash init_files_sha256",
+ "leanchecker_fresh_pass": true,
+ "leanchecker_fresh_isa": [
+  "x86_64",
+  "aarch64"
+ ],
+ "scope": "The 35 theorems are elementary steps about integers and natural numbers: counting inequalities, residues, coefficient identities, weak duality after clearing denominators and the rounding step. They do not formalize the reductions from codes to the programs, the character sums, the asymptotic theorems and densities or the certificates in cert.json. Those are written mathematics in the paper, and the exact Python programs of the stages.",
+ "packages": [
+  {
+   "folder": "stages/01_even_shell_lift",
+   "root": "ShellLift",
+   "source_archive_sha256": "b3f109a5ba28e36586e9041f94eb2bfc1ca294354a47a05021954ce2c383abc8",
+   "theorems": 5,
+   "files_sha256": {
+    "Audit.lean": "2659ad96238f546e8ce1ff729574df2e058502fb4ea7b1bf5ca49e42d4915918",
+    "ShellLift.lean": "0c98f2fca94c69d349e70a06e15a4bf36437b8a65f7a98d4a68649f340a340c3",
+    "lake-manifest.json": "de86f7bbf0e7139dba41667bb9ca40403a702d3780e252daa07d0b53b95ca685",
+    "lakefile.lean": "1731e21cbb8027a7fc1e73819f2003465f457a5e1a21430a23acb5bb1ed402ce",
+    "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"
+   },
+   "axioms_by_theorem": {
+    "ShellLift.pay": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "ShellLift.mark": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "ShellLift.d10": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "ShellLift.d12": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "ShellLift.audit50": []
+   },
+   "runs": [
+    {
+     "isa": "x86_64",
+     "processor": "AMD EPYC 7B12",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 5,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build ShellLift Audit",
+      "seconds": 1.874
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 1.126
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker ShellLift Audit",
+      "fresh": false,
+      "seconds": 2.411
+     },
+     "controls_refused": 1,
+     "control": "a false statement in ShellLift.lean stops the build",
+     "digest": "067559c69c0e803fc2ca7dcf8ed05b69f33ebac945aae1eb36a179d1690148e8"
+    },
+    {
+     "isa": "aarch64",
+     "processor": "Arm Cortex-A715 and Cortex-A710",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 5,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build ShellLift Audit",
+      "seconds": 3.852
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.71
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker ShellLift Audit",
+      "fresh": false,
+      "seconds": 1.503
+     },
+     "controls_refused": 1,
+     "control": "a false statement in ShellLift.lean stops the build",
+     "digest": "067559c69c0e803fc2ca7dcf8ed05b69f33ebac945aae1eb36a179d1690148e8"
+    },
+    {
+     "isa": "x86_64",
+     "processor": "AMD EPYC 7B12",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 5,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build ShellLift Audit",
+      "seconds": 1.565
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.801
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker -v --fresh Audit",
+      "fresh": true,
+      "seconds": 71.82
+     },
+     "controls_refused": 1,
+     "control": "a corrupted .olean file",
+     "digest": "0905fb7ec29c2dd5f3000ea814f6538d05a6f611031696dc8ad331992d07f635"
+    },
+    {
+     "isa": "aarch64",
+     "processor": "Arm Cortex-X925 and Cortex-A725",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 5,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build ShellLift Audit",
+      "seconds": 2.158
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.51
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker -v --fresh Audit",
+      "fresh": true,
+      "seconds": 32.202
+     },
+     "controls_refused": 1,
+     "control": "a corrupted .olean file",
+     "digest": "0905fb7ec29c2dd5f3000ea814f6538d05a6f611031696dc8ad331992d07f635"
+    },
+    {
+     "isa": "x86_64",
+     "processor": "Intel Xeon E5-1650 v4",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 5,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build ShellLift Audit",
+      "seconds": 2.4
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 1.1
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker -v --fresh Audit",
+      "fresh": true,
+      "seconds": 203.0
+     },
+     "second_kernel": {
+      "program": "nanoda_bin",
+      "declarations_checked": 1560,
+      "axioms": [
+       "Classical.choice",
+       "Quot.sound",
+       "propext"
+      ]
+     },
+     "controls_refused": 1,
+     "control": "a false statement in ShellLift.lean stops the build; the same statement unchanged, proved from the original theorem, passes",
+     "program": "verify.py --with-lean",
+     "folder": "read-only (0555 and 0444)"
+    }
+   ]
+  },
+  {
+   "folder": "stages/02_multilevel_hierarchy",
+   "root": "Shell",
+   "source_archive_sha256": "75c7da12823ce439bc9ba67bd8e9f94e3e19c9bb6966bc5e020e209ba3c927bd",
+   "theorems": 8,
+   "files_sha256": {
+    "Audit.lean": "c8705309ba8ba5c6492d87202c3fd9093b5421a1f7b35121e03aa02027dab4fd",
+    "Shell.lean": "25455648257d37404ad96f7b1b4758ee57812ddb898e552f7cb4cc738b9d2b60",
+    "lake-manifest.json": "de86f7bbf0e7139dba41667bb9ca40403a702d3780e252daa07d0b53b95ca685",
+    "lakefile.lean": "1b87c302eba2bed9ac34b8858ade36819f262ff99b77c20a9c0e2354fbd2936e",
+    "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"
+   },
+   "axioms_by_theorem": {
+    "ShellHierarchy.disjoint": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "ShellHierarchy.blocked": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "ShellHierarchy.mixed": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "ShellHierarchy.refund": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "ShellHierarchy.triple": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "ShellHierarchy.decay": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "ShellHierarchy.cancel": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "ShellHierarchy.dual": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   },
+   "runs": [
+    {
+     "isa": "x86_64",
+     "processor": "AMD EPYC 7B12",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 8,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Shell Audit",
+      "seconds": 1.772
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.623
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker Shell Audit",
+      "fresh": false,
+      "seconds": 1.6
+     },
+     "controls_refused": 1,
+     "control": "a false statement in Shell.lean stops the build",
+     "digest": "8877b22dc096a5baa1b91a1abcc1b812db112e333b6f51fedd190a0dd1ee8508"
+    },
+    {
+     "isa": "aarch64",
+     "processor": "Arm Cortex-A715 and Cortex-A710",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 8,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Shell Audit",
+      "seconds": 3.974
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.632
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker Shell Audit",
+      "fresh": false,
+      "seconds": 1.184
+     },
+     "controls_refused": 1,
+     "control": "a false statement in Shell.lean stops the build",
+     "digest": "8877b22dc096a5baa1b91a1abcc1b812db112e333b6f51fedd190a0dd1ee8508"
+    },
+    {
+     "isa": "x86_64",
+     "processor": "AMD EPYC 7B12",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 8,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Shell Audit",
+      "seconds": 1.599
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.847
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker -v --fresh Audit",
+      "fresh": true,
+      "seconds": 72.587
+     },
+     "controls_refused": 1,
+     "control": "a corrupted .olean file",
+     "digest": "8ca519992b9f6535c484ca7bacd96c905b56ddca20e1472926c4c9cbb50ad835"
+    },
+    {
+     "isa": "aarch64",
+     "processor": "Arm Cortex-X925 and Cortex-A725",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 8,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Shell Audit",
+      "seconds": 1.133
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.561
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker -v --fresh Audit",
+      "fresh": true,
+      "seconds": 39.952
+     },
+     "controls_refused": 1,
+     "control": "a corrupted .olean file",
+     "digest": "8ca519992b9f6535c484ca7bacd96c905b56ddca20e1472926c4c9cbb50ad835"
+    },
+    {
+     "isa": "x86_64",
+     "processor": "Intel Xeon E5-1650 v4",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 8,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Shell Audit",
+      "seconds": 2.4
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 1.3
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker -v --fresh Audit",
+      "fresh": true,
+      "seconds": 203.3
+     },
+     "second_kernel": {
+      "program": "nanoda_bin",
+      "declarations_checked": 1589,
+      "axioms": [
+       "Classical.choice",
+       "Quot.sound",
+       "propext"
+      ]
+     },
+     "controls_refused": 1,
+     "control": "a false statement in Shell.lean stops the build; the same statement unchanged, proved from the original theorem, passes",
+     "program": "verify.py --with-lean",
+     "folder": "read-only (0555 and 0444)"
+    }
+   ]
+  },
+  {
+   "folder": "stages/03_shell_ceiling",
+   "root": "Core",
+   "source_archive_sha256": "51636c2e3559f3adc9a9bbd722d8897810b17377ef92277a3ca60fc4ce598715",
+   "theorems": 8,
+   "files_sha256": {
+    "Audit.lean": "ab3ea5c359ab1f8006decb9d8e87eaeea736032a92702e5cc78fc5c23f621b58",
+    "Core.lean": "a9c8523461567f5d17fab2692f47452a783523ac89bf75b79512b2730eed2ba3",
+    "lake-manifest.json": "de86f7bbf0e7139dba41667bb9ca40403a702d3780e252daa07d0b53b95ca685",
+    "lakefile.lean": "1c405be6acb8c93b1f1efe1fa75c435eaa52ebafabae94f03f7b946de26c4e4d",
+    "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"
+   },
+   "axioms_by_theorem": {
+    "Wave17.aggregate": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "Wave17.markLoss": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "Wave17.clique": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "Wave17.missing": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "Wave17.overlap": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "Wave17.exceptional": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "Wave17.annihilate": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "Wave17.price": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   },
+   "runs": [
+    {
+     "isa": "x86_64",
+     "processor": "AMD EPYC 7B12",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 8,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Core Audit",
+      "seconds": 2.052
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.976
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker Core Audit",
+      "fresh": false,
+      "seconds": 2.452
+     },
+     "controls_refused": 1,
+     "control": "a false statement in Core.lean stops the build",
+     "digest": "780a9c719c4faf45c5a42b99c5fcf639d47c92b93cb1a7d5a3cbdcddf580fd1c"
+    },
+    {
+     "isa": "aarch64",
+     "processor": "Arm Cortex-A715 and Cortex-A710",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 8,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Core Audit",
+      "seconds": 1.612
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.719
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker Core Audit",
+      "fresh": false,
+      "seconds": 1.654
+     },
+     "controls_refused": 1,
+     "control": "a false statement in Core.lean stops the build",
+     "digest": "780a9c719c4faf45c5a42b99c5fcf639d47c92b93cb1a7d5a3cbdcddf580fd1c"
+    },
+    {
+     "isa": "x86_64",
+     "processor": "AMD EPYC 7B12",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 8,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Core Audit",
+      "seconds": 1.157
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.645
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker -v --fresh Audit",
+      "fresh": true,
+      "seconds": 60.801
+     },
+     "controls_refused": 1,
+     "control": "a corrupted .olean file",
+     "digest": "e4c8636cb61f848b7b2c50684ff126cb8babe0f608dfd111e7ba16e433802646"
+    },
+    {
+     "isa": "aarch64",
+     "processor": "Arm Cortex-X925 and Cortex-A725",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 8,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Core Audit",
+      "seconds": 0.936
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.449
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker -v --fresh Audit",
+      "fresh": true,
+      "seconds": 32.669
+     },
+     "controls_refused": 1,
+     "control": "a corrupted .olean file",
+     "digest": "e4c8636cb61f848b7b2c50684ff126cb8babe0f608dfd111e7ba16e433802646"
+    },
+    {
+     "isa": "x86_64",
+     "processor": "Intel Xeon E5-1650 v4",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 8,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Core Audit",
+      "seconds": 2.4
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 1.1
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker -v --fresh Audit",
+      "fresh": true,
+      "seconds": 232.2
+     },
+     "second_kernel": {
+      "program": "nanoda_bin",
+      "declarations_checked": 1566,
+      "axioms": [
+       "Classical.choice",
+       "Quot.sound",
+       "propext"
+      ]
+     },
+     "controls_refused": 1,
+     "control": "a false statement in Core.lean stops the build; the same statement unchanged, proved from the original theorem, passes",
+     "program": "verify.py --with-lean",
+     "folder": "read-only (0555 and 0444)"
+    }
+   ]
+  },
+  {
+   "folder": "stages/04_two_way_incomparability",
+   "root": "Core",
+   "source_archive_sha256": "d7cf51a0ec50d9d4b8dc019f16964c48f29b91f8162fc1d48b44829a708a91b9",
+   "theorems": 7,
+   "files_sha256": {
+    "Audit.lean": "8814a68983fade6b0ab46e45aedd41089af3620d21b2b755ae3e71e222c6f3f4",
+    "Core.lean": "7bd52cd05dc3fd3fc5800ab52548a6ab0d8afdb03d7903c3ee1d9ad7b7bb61be",
+    "lake-manifest.json": "de86f7bbf0e7139dba41667bb9ca40403a702d3780e252daa07d0b53b95ca685",
+    "lakefile.lean": "971a14223654c95fee540bdcea4a2ba4c3323812a620aa23fafd327548150d68",
+    "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"
+   },
+   "axioms_by_theorem": {
+    "Wave18.fourth": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "Wave18.lattice": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "Wave18.contact": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "Wave18.chord": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "Wave18.lloyd": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "Wave18.orbit": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "Wave18.separate": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   },
+   "runs": [
+    {
+     "isa": "x86_64",
+     "processor": "AMD EPYC 7B12",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 7,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Core Audit",
+      "seconds": 2.149
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 1.014
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker Core Audit",
+      "fresh": false,
+      "seconds": 2.266
+     },
+     "controls_refused": 1,
+     "control": "a false statement in Core.lean stops the build",
+     "digest": "c8507e5531afb09f48e713ae2dee521c99bc5c842a6bf6a0d899eb1ba1c6f1cf"
+    },
+    {
+     "isa": "aarch64",
+     "processor": "Arm Cortex-A715 and Cortex-A710",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 7,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Core Audit",
+      "seconds": 2.659
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.566
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker Core Audit",
+      "fresh": false,
+      "seconds": 1.431
+     },
+     "controls_refused": 1,
+     "control": "a false statement in Core.lean stops the build",
+     "digest": "c8507e5531afb09f48e713ae2dee521c99bc5c842a6bf6a0d899eb1ba1c6f1cf"
+    },
+    {
+     "isa": "x86_64",
+     "processor": "AMD EPYC 7B12",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 7,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Core Audit",
+      "seconds": 2.211
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.782
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker -v --fresh Audit",
+      "fresh": true,
+      "seconds": 68.611
+     },
+     "controls_refused": 1,
+     "control": "a corrupted .olean file",
+     "digest": "92ea5b538c539e32c3182fd5126fa595f20ea0fb4b46a68061416abaf615e259"
+    },
+    {
+     "isa": "aarch64",
+     "processor": "Arm Cortex-X925 and Cortex-A725",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 7,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Core Audit",
+      "seconds": 1.033
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.38
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker -v --fresh Audit",
+      "fresh": true,
+      "seconds": 55.607
+     },
+     "controls_refused": 1,
+     "control": "a corrupted .olean file",
+     "digest": "92ea5b538c539e32c3182fd5126fa595f20ea0fb4b46a68061416abaf615e259"
+    },
+    {
+     "isa": "x86_64",
+     "processor": "Intel Xeon E5-1650 v4",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 7,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Core Audit",
+      "seconds": 2.7
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 1.4
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker -v --fresh Audit",
+      "fresh": true,
+      "seconds": 226.9
+     },
+     "second_kernel": {
+      "program": "nanoda_bin",
+      "declarations_checked": 3338,
+      "axioms": [
+       "Classical.choice",
+       "Quot.sound",
+       "propext"
+      ]
+     },
+     "controls_refused": 1,
+     "control": "a false statement in Core.lean stops the build; the same statement unchanged, proved from the original theorem, passes",
+     "program": "verify.py --with-lean",
+     "folder": "read-only (0555 and 0444)"
+    }
+   ]
+  },
+  {
+   "folder": "stages/05_shell_intersection_sdp",
+   "root": "Core",
+   "source_archive_sha256": "2c879304e73182d669c495eced7056c4094976614c09875cc97944c54b6f8d8b",
+   "theorems": 7,
+   "files_sha256": {
+    "Audit.lean": "c55f60700a6861c3f4c11ac2efe3e760d175a8ac494a13f8f92719d6a49f1bca",
+    "Core.lean": "8c0e1dcdcc7ab6f9e7bf35716d217854da3d6be33e205b16be1d1b7356fa0191",
+    "lake-manifest.json": "de86f7bbf0e7139dba41667bb9ca40403a702d3780e252daa07d0b53b95ca685",
+    "lakefile.lean": "f80115c21977fe9fe0141804d93cabf7f7534fb2d30143e7000b4dfa08e4acc6",
+    "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"
+   },
+   "axioms_by_theorem": {
+    "Intersection.anchored": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "Intersection.price": [
+     "propext"
+    ],
+    "Intersection.tracePair": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "Intersection.pivot": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "Intersection.absorb": [
+     "propext"
+    ],
+    "Intersection.close": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "Intersection.integerCut": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   },
+   "runs": [
+    {
+     "isa": "x86_64",
+     "processor": "AMD EPYC 7B12",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 7,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Core Audit",
+      "seconds": 1.493
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.805
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker Core Audit",
+      "fresh": false,
+      "seconds": 2.182
+     },
+     "controls_refused": 1,
+     "control": "a false statement in Core.lean stops the build",
+     "digest": "1f3290371ac9b62396c7da524421da05715458450f7f36c11c96bc1594c57ce7"
+    },
+    {
+     "isa": "aarch64",
+     "processor": "Arm Cortex-A715 and Cortex-A710",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 7,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Core Audit",
+      "seconds": 2.715
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.706
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker Core Audit",
+      "fresh": false,
+      "seconds": 1.542
+     },
+     "controls_refused": 1,
+     "control": "a false statement in Core.lean stops the build",
+     "digest": "1f3290371ac9b62396c7da524421da05715458450f7f36c11c96bc1594c57ce7"
+    },
+    {
+     "isa": "x86_64",
+     "processor": "AMD EPYC 7B12",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 7,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Core Audit",
+      "seconds": 1.32
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.834
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker -v --fresh Audit",
+      "fresh": true,
+      "seconds": 67.696
+     },
+     "controls_refused": 1,
+     "control": "a corrupted .olean file",
+     "digest": "367f87b18f444a782601d221dfed63f520cf3226ee52bf0e4f6a8bf5779836b5"
+    },
+    {
+     "isa": "aarch64",
+     "processor": "Arm Cortex-X925 and Cortex-A725",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 7,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Core Audit",
+      "seconds": 1.059
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.542
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker -v --fresh Audit",
+      "fresh": true,
+      "seconds": 708.826
+     },
+     "controls_refused": 1,
+     "control": "a corrupted .olean file",
+     "note": "paused for 640 s of this time to make room for other work",
+     "digest": "367f87b18f444a782601d221dfed63f520cf3226ee52bf0e4f6a8bf5779836b5"
+    },
+    {
+     "isa": "x86_64",
+     "processor": "Intel Xeon E5-1650 v4",
+     "date": "2026-12-28",
+     "verdict": "PASS",
+     "exit_code": 0,
+     "theorems": 7,
+     "init_files_sha256": "b169f478e14243e0acc14d96a55f381b4b7627a1ee1d30266666311c75602c5c",
+     "build": {
+      "command": "lake --wfail build Core Audit",
+      "seconds": 2.5
+     },
+     "axioms": {
+      "command": "lake env lean Audit.lean",
+      "seconds": 0.9
+     },
+     "leanchecker": {
+      "command": "lake env leanchecker -v --fresh Audit",
+      "fresh": true,
+      "seconds": 221.9
+     },
+     "second_kernel": {
+      "program": "nanoda_bin",
+      "declarations_checked": 2645,
+      "axioms": [
+       "Classical.choice",
+       "Quot.sound",
+       "propext"
+      ]
+     },
+     "controls_refused": 1,
+     "control": "a false statement in Core.lean stops the build; the same statement unchanged, proved from the original theorem, passes",
+     "program": "verify.py --with-lean",
+     "folder": "read-only (0555 and 0444)"
+    }
+   ]
+  }
+ ]
+}

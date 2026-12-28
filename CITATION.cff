@@ -1,0 +1,140 @@
+cff-version: 1.2.0
+message: "If you use this manuscript, its exact zero-float certificate verification suite, or its pure-Init Lean 4.37.0 formalization, please cite it as below together with the foundational coding-theory, Terwilliger SDP, and exact-certification prior art listed under references."
+type: software
+title: "A Multi-Level Complementary-Shell Linear-Programming Hierarchy for Binary Codes: Two-Way Incomparability and Exact Certified Intersection with Schrijver's Terwilliger Semidefinite Bound"
+version: 1.0.0
+date-released: "2026-12-28"
+doi: "10.5281/zenodo.25714975"
+license: Apache-2.0
+repository-code: "https://github.com/Keven-Crick/complementary-shell-hierarchy-and-schrijver-sdp"
+authors:
+  - family-names: "Crick"
+    given-names: "Keven"
+    email: "kevencrick@icloud.com"
+    orcid: "https://orcid.org/0009-0005-1705-5205"
+    affiliation: "Independent Researcher"
+keywords:
+  - "binary error-correcting codes"
+  - "Delsarte linear programming bound"
+  - "complementary-shell hierarchy"
+  - "Terwilliger algebra"
+  - "Schrijver semidefinite bound"
+  - "two-way incomparability"
+  - "exact rational certification"
+  - "Lean 4"
+references:
+  - type: article
+    title: "An algebraic approach to the association schemes of coding theory"
+    authors:
+      - family-names: "Delsarte"
+        given-names: "Philippe"
+    journal: "Philips Research Reports Supplements"
+    issue: 10
+    start: 1
+    end: 97
+    year: 1973
+  - type: article
+    title: "Binary codes with a minimum distance of four"
+    authors:
+      - family-names: "Best"
+        given-names: "M. R."
+    journal: "IEEE Transactions on Information Theory"
+    volume: 26
+    issue: 6
+    start: 738
+    end: 742
+    doi: "10.1109/TIT.1980.1056269"
+    year: 1980
+  - type: article
+    title: "Improved upper bounds on sizes of codes"
+    authors:
+      - family-names: "Mounits"
+        given-names: "Beniamin"
+      - family-names: "Etzion"
+        given-names: "Tuvi"
+      - family-names: "Litsyn"
+        given-names: "Simon"
+    journal: "IEEE Transactions on Information Theory"
+    volume: 48
+    issue: 4
+    start: 880
+    end: 886
+    doi: "10.1109/18.992776"
+    year: 2002
+  - type: article
+    title: "New Code Upper Bounds From the Terwilliger Algebra and Semidefinite Programming"
+    authors:
+      - family-names: "Schrijver"
+        given-names: "Alexander"
+    journal: "IEEE Transactions on Information Theory"
+    volume: 51
+    issue: 8
+    start: 2859
+    end: 2866
+    doi: "10.1109/TIT.2005.851748"
+    year: 2005
+  - type: article
+    title: "Semidefinite Code Bounds Based on Quadruple Distances"
+    authors:
+      - family-names: "Gijswijt"
+        given-names: "Dion C."
+      - family-names: "Mittelmann"
+        given-names: "Hans D."
+      - family-names: "Schrijver"
+        given-names: "Alexander"
+    journal: "IEEE Transactions on Information Theory"
+    volume: 58
+    issue: 5
+    start: 2697
+    end: 2705
+    doi: "10.1109/TIT.2012.2184845"
+    year: 2012
+  - type: article
+    title: "Improved Semidefinite Programming Bound on Sizes of Codes"
+    authors:
+      - family-names: "Kim"
+        given-names: "Hyun Kwang"
+      - family-names: "Toàn"
+        given-names: "Phan Thanh"
+    journal: "IEEE Transactions on Information Theory"
+    volume: 59
+    issue: 11
+    start: 7337
+    end: 7345
+    doi: "10.1109/TIT.2013.2277714"
+    year: 2013
+  - type: article
+    title: "The existence of designs"
+    authors:
+      - family-names: "Keevash"
+        given-names: "Peter"
+    url: "https://arxiv.org/abs/1401.3665v4"
+    year: 2014
+  - type: article
+    title: "The sextuply shortened binary Golay code is optimal"
+    authors:
+      - family-names: "Östergård"
+        given-names: "Patric R. J."
+    journal: "Designs, Codes and Cryptography"
+    volume: 87
+    issue: "2-3"
+    start: 341
+    end: 347
+    doi: "10.1007/s10623-018-0532-z"
+    year: 2019
+  - type: conference-paper
+    title: "The Lean 4 Theorem Prover and Programming Language"
+    authors:
+      - family-names: "de Moura"
+        given-names: "Leonardo"
+      - family-names: "Ullrich"
+        given-names: "Sebastian"
+    doi: "10.1007/978-3-030-79876-5_37"
+    year: 2021
+  - type: article
+    title: "Integer Convolution Kernels and Strict Improvements of the Delsarte Linear Programming Bound for Binary Codes"
+    authors:
+      - family-names: "Liu"
+        given-names: "Xing"
+    url: "https://arxiv.org/abs/2612.34344v1"
+    year: 2026
